@@ -1,0 +1,6 @@
+{
+  "name": "두근두근 나의 선물은~ - 학급 선물 뽑기",
+  "description": "문방구 접힌 종이 뽑기 스타일의 학급 선물 뽑기 프로그램. 30개 종이 뽑기, 중복 방지, 2초 기대감 연출, 교사용 엑셀 내보내기 기능 제공.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
